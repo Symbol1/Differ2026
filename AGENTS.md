@@ -11,6 +11,7 @@
   zㄈ xㄌ cㄏ vㄒ bㄖ nㄙ mㄩ ,ㄝ .ㄡ /ㄥ
   ```
 
+- 課程進度與考試範圍以 `進度.txt` 為準：沒列在裡面的章節就不教、不考（例如 Section 6.4）。`jjding/` 的講義與考古題寫的範圍若與 `進度.txt` 不同，以 `進度.txt` 為準。
 - `.DS_Store`（macOS Finder 在每個資料夾產生的檔案）不進 git：`.gitignore` 要有 `.DS_Store` 一行（任何層級的資料夾都適用），`git add` 時也不要加進去。發現它已經被 commit 過時，只用 `git rm --cached` 不夠，還要從整個歷史中刪除，例如 `git filter-repo --invert-paths --path-glob '*.DS_Store'`。改寫歷史之後要 force push，push 之前先在 chat 中向使用者確認。
 
 # Notebook 格式
